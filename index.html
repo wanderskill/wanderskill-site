@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wander Skill</title>
+  <meta name="description" content="Wander Skill – A Nova Era do Drill em Angola. Músicas, vídeos, booking e press." />
+  <style>
+    :root{--bg:#050505;--panel:#0f0f0f;--muted:#bdb5ac;--accent:#c59b2a;--glass:rgba(255,255,255,0.03);}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;color:#fff;background:linear-gradient(180deg,#030303 0%,#0b0b0f 100%)}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+
+    header{display:flex;align-items:center;gap:20px;padding:18px 0}
+    .brand{font-weight:800;font-size:20px;letter-spacing:1px}
+    .subtitle{color:var(--muted);font-size:13px}
+    nav{margin-left:auto;display:flex;gap:12px}
+    nav a{padding:8px 12px;border-radius:8px;font-size:14px;background:var(--glass)}
+
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:30px;align-items:center;padding:28px 0}
+    .title{font-size:36px;margin:0 0 12px;color:#fff;text-transform:none}
+    .tagline{color:var(--muted);margin:0 0 18px;font-size:16px}
+    .actions{display:flex;gap:12px}
+    .btn-primary{background:var(--accent);color:#060606;padding:12px 16px;border-radius:10px;font-weight:700}
+    .btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.05);padding:12px 16px;border-radius:10px;color:var(--muted)}
+
+    .card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:14px;padding:14px}
+
+    section{margin:28px 0}
+    h2{margin:0 0 12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+
+    .video-embed{position:relative;padding-top:56.25%;border-radius:10px;overflow:hidden}
+    .video-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:0}
+
+    .socials{display:flex;gap:10px;flex-wrap:wrap}
+    .socials a{display:inline-flex;align-items:center;gap:8px;padding:8px 10px;background:var(--glass);border-radius:10px;font-size:14px}
+
+    .bio{background:var(--panel);padding:16px;border-radius:12px;color:var(--muted)}
+
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .gallery img{width:100%;height:160px;object-fit:cover;border-radius:8px}
+
+    .contact-card{display:flex;flex-direction:column;gap:10px;background:var(--panel);padding:16px;border-radius:12px}
+
+    footer{padding:18px 0;color:var(--muted);font-size:14px;text-align:center}
+
+    /* Hero image */
+    .hero-photo{width:100%;height:420px;border-radius:12px;overflow:hidden;box-shadow:0 10px 30px rgba(0,0,0,0.6);}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;transform:scale(1);transition:transform 1s ease;}
+
+    /* Animations */
+    .fade-in{opacity:0;transform:translateY(14px);transition:opacity 700ms ease, transform 700ms ease;}
+    .fade-in.show{opacity:1;transform:translateY(0);}
+    .zoom-on-hover:hover img{transform:scale(1.04);}
+
+    @media(max-width:920px){.hero{grid-template-columns:1fr;}.hero-photo{height:320px}.gallery{grid-template-columns:repeat(2,1fr)}.title{font-size:28px}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div>
+        <div class="brand">Wander Skill</div>
+        <div class="subtitle">CEO da CLONEmusic • A Nova Era do Drill em Angola</div>
+      </div>
+
+      <nav>
+        <a href="#musicas">MÚSICAS</a>
+        <a href="#sobre">SOBRE</a>
+        <a href="#galeria">GALERIA</a>
+        <a href="#contato">BOOKING</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <h1 class="title">Wander Skill</h1>
+          <p class="tagline">Wander Skill – A Nova Era do Drill em Angola</p>
+
+          <div class="actions">
+            <a class="btn-primary" href="#musicas">Ouvir Agora</a>
+            <a class="btn-ghost" href="#contato">Contratar</a>
+          </div>
+
+          <div style="margin-top:18px" class="socials fade-in">
+            <a href="https://www.instagram.com/wanderskilll" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://m.facebook.com/Wanderskilll" target="_blank" rel="noopener">Facebook</a>
+            <a href="https://www.tiktok.com/@wanderskill" target="_blank" rel="noopener">TikTok</a>
+            <a href="https://x.com/wanderskilll" target="_blank" rel="noopener">X / Twitter</a>
+            <a href="https://soundcloud.com/wanderskill" target="_blank" rel="noopener">SoundCloud</a>
+          </div>
+        </div>
+
+        <div class="hero-photo card zoom-on-hover fade-in">
+          <img src="hero.jpg" alt="Wander Skill - capa" />
+        </div>
+      </section>
+
+      <section id="musicas">
+        <h2>Músicas & Links</h2>
+        <div class="grid">
+          <div class="card fade-in">
+            <strong>Batalha</strong>
+            <p style="margin:6px 0;color:var(--muted);font-size:14px">Assiste ao vídeo oficial no YouTube.</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px">
+              <a href="https://youtu.be/L3QgRANR_Wo" target="_blank" class="btn-ghost">Ver no YouTube</a>
+              <a href="https://open.spotify.com/artist/7G3onE5Zy7jdqtsLJNrIvD?si=twelwftlTEONqWCcuSYXQw" target="_blank" class="btn-ghost">Spotify</a>
+              <a href="https://music.apple.com/ao/artist/wander-skill/1735895401" target="_blank" class="btn-ghost">Apple Music</a>
+              <a href="https://soundcloud.com/wanderskill" target="_blank" class="btn-ghost">SoundCloud</a>
+            </div>
+          </div>
+
+          <div class="card fade-in">
+            <strong>Vídeos</strong>
+            <p style="color:var(--muted);margin:6px 0;font-size:13px">Canal oficial no YouTube — vídeo em destaque abaixo.</p>
+            <div style="margin-top:10px" class="video-embed">
+              <iframe src="https://www.youtube.com/embed/L3QgRANR_Wo" title="Batalha — Wander Skill" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <div class="card fade-in">
+            <strong>Ouvir / Seguir</strong>
+            <p style="color:var(--muted);margin:6px 0;font-size:13px">Segue-me nas plataformas:</p>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-top:10px">
+              <a href="https://open.spotify.com/artist/7G3onE5Zy7jdqtsLJNrIvD?si=twelwftlTEONqWCcuSYXQw" target="_blank">Spotify — Wander Skill</a>
+              <a href="https://music.apple.com/ao/artist/wander-skill/1735895401" target="_blank">Apple Music — Wander Skill</a>
+              <a href="https://soundcloud.com/wanderskill" target="_blank">SoundCloud</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="sobre">
+        <h2>Sobre Wander Skill</h2>
+        <div class="bio fade-in">
+          <p>Wander Skill é um artista angolano, referência crescente no movimento Drill em Angola. CEO do grupo de rap Star Music e fundador da produtora CLONEmusic, Wander começou a construir o seu nome com letras autênticas, flows agressivos e uma visão clara: elevar o Drill angolano a nível internacional.</p>
+          <p>Reconhecido pelo seu estilo único e pela autenticidade das suas rimas, Wander Skill escreve, produz e desenvolve os próprios projetos musicais — cuidando pessoalmente de cada detalhe da sua carreira. A sua primeira música oficial, <strong>“Nova Era”</strong>, lançada em 2024, marcou o início de uma nova fase na cultura do Drill nacional.</p>
+          <p>Com uma sonoridade firme e visual impactante, Wander Skill representa a nova geração de artistas independentes de Angola — criados no gueto, mas focados no topo.</p>
+        </div>
+      </section>
+
+      <section id="galeria">
+        <h2>Galeria</h2>
+        <div class="gallery fade-in">
+          <img src="hero.jpg" alt="foto">
+          <img src="hero.jpg" alt="foto">
+          <img src="hero.jpg" alt="foto">
+        </div>
+        <p style="color:var(--muted);font-size:13px;margin-top:8px">Enviar fotos em alta resolução para atualizarmos a galeria.</p>
+      </section>
+
+      <section id="contato">
+        <h2>Booking & Contato</h2>
+        <div class="contact-card fade-in">
+          <div><strong>Telefone:</strong> <a href="tel:+244940405517">+244 940 405 517</a></div>
+          <div><strong>E-mail:</strong> <a href="mailto:contato.wanderskill@gmail.com">contato.wanderskill@gmail.com</a></div>
+          <div style="color:var(--muted);font-size:13px">Para press kit, apresentações e colaborações, entra em contacto através do telefone ou e-mail.</div>
+        </div>
+      </section>
+
+    </main>
+
+    <footer>
+      © <span id="year"></span> Wander Skill — CLONEmusic. Todos os direitos reservados.
+    </footer>
+  </div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple scroll animation using IntersectionObserver
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, {threshold: 0.12});
+
+    document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
